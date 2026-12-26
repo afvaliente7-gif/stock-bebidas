@@ -23,8 +23,7 @@ var d='';try{d=localStorage.getItem('devid')||'';if(!d){d=Date.now().toString(36
 document.getElementById('f').src='https://script.google.com/macros/s/AKfycbzSt_8wPNRPIyJW1c3YGLB9ztjPsYbDEN20QUkqFMKw4r_fBSQiE_d41QLX8HIaD_-CNw/exec'+(d?'?dev='+d:'');
 function z(){try{window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0}catch(e){}}
 document.addEventListener('visibilitychange',function(){if(!document.hidden){z();setTimeout(z,300)}});
-window.addEventListener('pageshow',z);window.addEventListener('focus',function(){setTimeout(z,100)});
-window.addEventListener('resize',function(){setTimeout(z,150)});window.addEventListener('scroll',function(){if(window.scrollY)setTimeout(z,150)});
+window.addEventListener('pageshow',z);
 </script>
 </body>
 </html>
